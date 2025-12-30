@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Продукционная система</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Продукционная система</h1>
+        
+        <!-- Форма загрузки файлов -->
+        <div class="file-upload">
+            <h3>Загрузите файлы данных:</h3>
+            <div class="upload-group">
+                <div class="file-input">
+                    <label for="factsFile">Факты (facts.txt):</label>
+                    <input type="file" id="factsFile" accept=".txt">
+                </div>
+                <div class="file-input">
+                    <label for="rulesFile">Правила (rules.txt):</label>
+                    <input type="file" id="rulesFile" accept=".txt">
+                </div>
+                <button id="loadFilesBtn">Загрузить данные</button>
+            </div>
+        </div>
+        
+        <div class="control-panel">
+            <div class="input-group">
+                <input type="text" id="goalInput" placeholder="ID цели (f101)">
+                <button id="addGoalBtn">+</button>
+            </div>
+            
+            <div class="goals-box">
+                <h3>Цели: <span id="goalsCount">0</span></h3>
+                <div id="goalsList"></div>
+            </div>
+            
+            <div class="buttons">
+                <button id="forwardBtn" disabled>Прямой вывод</button>
+                <button id="backwardBtn" disabled>Обратный вывод</button>
+                <label>
+                    <input type="checkbox" id="useBasicFacts">
+                    Только базовые
+                </label>
+            </div>
+        </div>
+        
+        <div class="output">
+            <h3>Вывод:</h3>
+            <div id="outputText"></div>
+        </div>
+    </div>
+
+    <script src="production-system.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
